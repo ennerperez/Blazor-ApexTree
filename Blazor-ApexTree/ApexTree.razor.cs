@@ -15,7 +15,7 @@ public partial class ApexTree<TItem> : ComponentBase, IAsyncDisposable
     /// The main node to display in the chart. Add all child items to this node.
     /// </summary>
     [Parameter]
-    public DataNode<TItem> Parent { get; set; }
+    public DataNode<TItem>? Parent { get; set; }
 
     /// <summary>
     /// The options to customize the chart with.
@@ -52,7 +52,7 @@ public partial class ApexTree<TItem> : ComponentBase, IAsyncDisposable
             IsLibraryLoaded = true;
         }
 
-        if (IsLibraryLoaded && IsChartLoaded == false && ParentSet)
+        if (firstRender && IsLibraryLoaded && IsChartLoaded == false && ParentSet)
         {
             ParentSet = false;
             IsChartLoaded = true;
@@ -70,8 +70,6 @@ public partial class ApexTree<TItem> : ComponentBase, IAsyncDisposable
                 Options.NodeTemplate = "(content) => { return `<div style='display: flex; justify-content: center; align-items: center; text-align: center; height: 100%;'>${content}</div>`; }";
             else if (UnderlyingType == typeof(Image))
                 Options.NodeTemplate = "(content) => { return `<div style='display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100%;'><img style='width: 50px; height: 50px; border-radius: 50%;' src='${content.url}' /><div>${content.name}</div></div>`; }";
-            else
-                throw new ArgumentException("Must provide a node template when TItem is not string.", nameof(Options.NodeTemplate));
         }
     }
 
@@ -138,9 +136,9 @@ public partial class ApexTree<TItem> : ComponentBase, IAsyncDisposable
     }
 
     /// <inheritdoc />
-    public async ValueTask DisposeAsync()
+    public ValueTask DisposeAsync()
     {
         GC.SuppressFinalize(this);
-        await JsRuntime.InvokeVoidAsync("blazorApextree.DeleteChart", Id);
+        return ValueTask.CompletedTask;
     }
 }

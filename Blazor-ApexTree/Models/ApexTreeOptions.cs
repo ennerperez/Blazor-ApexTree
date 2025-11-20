@@ -22,7 +22,7 @@ public class ApexTreeOptions : DataNodeOptions
 	/// The width of graph container.
 	/// </summary>
 	[JsonIgnore]
-	public int Width { get; set; } = 400;
+	public int? Width { get; set; }
 
 	[JsonInclude]
 	[JsonPropertyName("width")]
@@ -38,7 +38,7 @@ public class ApexTreeOptions : DataNodeOptions
 	/// The height of graph container in pixels.
 	/// </summary>
 	[JsonIgnore]
-	public int Height { get; set; } = 400;
+	public int? Height { get; set; }
 
 	[JsonInclude]
 	[JsonPropertyName("height")]
