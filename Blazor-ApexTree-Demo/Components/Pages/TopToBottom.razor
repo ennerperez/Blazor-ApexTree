@@ -1,0 +1,52 @@
+﻿@page "/TopToBottom"
+@using System.Text.Json
+@rendermode InteractiveServer
+
+<h3>Top to bottom</h3>
+
+<button class="btn btn-primary" @onclick="Export">Export to SVG</button>
+
+<div class="w-100">
+    <ApexTree @ref="Tree" TItem="Person" Parent="Parent" Options="Options"/>
+</div>
+
+@code {
+
+    protected override async Task OnInitializedAsync()
+    {
+        await base.OnInitializedAsync();
+
+        var nodeTemplate = await File.ReadAllTextAsync("wwwroot/data/toptobottom.html");
+        Options = new ApexTreeOptions
+        {
+            Width = 100,
+            WidthUnits = LengthUnits.Percent,
+            Height = 100,
+            HeightUnits = LengthUnits.Percent,
+            Debug = true,
+            NodeTemplate = $"(content) => {{ return `{nodeTemplate}`; }}"
+        };
+        await using var stream = File.OpenRead("wwwroot/data/toptobottom.json");
+        Parent = await JsonSerializer.DeserializeAsync<DataNode<Person>>(stream,
+            new JsonSerializerOptions()
+            {
+                PropertyNameCaseInsensitive = true
+            }) ?? new DataNode<Person>();
+    }
+
+    public class Person
+    {
+        public string ImageURL { get; set; }
+        public string Name { get; set; }
+    }
+
+    public DataNode<Person> Parent { get; set; } = new();
+    public ApexTreeOptions Options { get; set; } = new();
+    public required ApexTree<Person> Tree { get; set; }
+
+    private async Task Export(MouseEventArgs obj)
+    {
+        var result = await Tree.ExportToSvg();
+    }
+
+}

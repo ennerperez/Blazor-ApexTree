@@ -1,0 +1,189 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg"
+     version="1.1"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="100%"
+     height="100%"
+     viewBox="-60 0 100 360"
+     style="">
+    <g transform="translate(0, 0)"
+       data-self="root"
+       style="font-size: 14px; font-weight: 400; font-family: ; color: #000000;"
+       id="root">
+        <path d="M -225 120 L -225 120 L -225 120 L -225 120 C  -225 110 -225 110 -215 110 L -35 110 C  -25 110 -25 110 -25 100 L -25 100"
+              id="mh-ms"
+              fill="none"
+              stroke-width="1"
+              stroke="#bcbcbc"></path>
+        <path d="M 175 120 L 175 120 L 175 120 L 175 120 C  175 110 175 110 165 110 L -15 110 C  -25 110 -25 110 -25 100 L -25 100"
+              id="cs-ms"
+              fill="none"
+              stroke-width="1"
+              stroke="#bcbcbc"></path>
+        <path d="M -325 240 L -325 240 L -325 240 L -325 240 C  -325 230 -325 230 -315 230 L -235 230 C  -225 230 -225 230 -225 220 L -225 220"
+              id="kb-mh"
+              fill="none"
+              stroke-width="1"
+              stroke="#bcbcbc"></path>
+        <path d="M -125 240 L -125 240 L -125 240 L -125 240 C  -125 230 -125 230 -135 230 L -215 230 C  -225 230 -225 230 -225 220 L -225 220"
+              id="cr-mh"
+              fill="none"
+              stroke-width="1"
+              stroke="#bcbcbc"></path>
+        <path d="M 75 240 L 75 240 L 75 240 L 75 240 C  75 230 75 230 85 230 L 165 230 C  175 230 175 230 175 220 L 175 220"
+              id="Noah_Chandler-cs"
+              fill="none"
+              stroke-width="1"
+              stroke="#bcbcbc"></path>
+        <path d="M 275 240 L 275 240 L 275 240 L 275 240 C  275 230 275 230 265 230 L 185 230 C  175 230 175 230 175 220 L 175 220"
+              id="Felix_Wagner-cs"
+              fill="none"
+              stroke-width="1"
+              stroke="#bcbcbc"></path>
+        <g transform="translate(-100, 0)"
+           data-self="ms"
+           style="font-size: null; font-weight: null; font-family: null; color: null;">
+            <foreignObject
+                    width="150"
+                    height="100">
+                <div xmlns="http://www.w3.org/1999/xhtml"
+                     style="border-color: null; border-style: null; border-width: nullpx; border-radius: 5px; background-color: #cdb4db; height: 100%; box-sizing: border-box;null">
+                    <div style="display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;height: 100%;">
+                        <img style="width: 50px;height: 50px;border-radius: 50%;"
+                             src="https://i.pravatar.cc/300?img=68"
+                             alt=""/>
+                        <div style="font-weight: bold; font-family: Arial; font-size: 14px">
+                            Margret
+                            Swanson
+                        </div>
+                    </div>
+                </div>
+            </foreignObject>
+        </g>
+        <g transform="translate(-300, 120)"
+           data-self="mh"
+           data-parent="ms"
+           style="font-size: null; font-weight: null; font-family: null; color: null;">
+            <foreignObject
+                    width="150"
+                    height="100">
+                <div xmlns="http://www.w3.org/1999/xhtml"
+                     style="border-color: null; border-style: null; border-width: nullpx; border-radius: 5px; background-color: #ffafcc; height: 100%; box-sizing: border-box;null">
+                    <div style="display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;height: 100%;">
+                        <img style="width: 50px;height: 50px;border-radius: 50%;"
+                             src="https://i.pravatar.cc/300?img=69"
+                             alt=""/>
+                        <div style="font-weight: bold; font-family: Arial; font-size: 14px">
+                            Mark
+                            Hudson
+                        </div>
+                    </div>
+                </div>
+            </foreignObject>
+        </g>
+        <g transform="translate(100, 120)"
+           data-self="cs"
+           data-parent="ms"
+           style="font-size: null; font-weight: null; font-family: null; color: null;">
+            <foreignObject
+                    width="150"
+                    height="100">
+                <div xmlns="http://www.w3.org/1999/xhtml"
+                     style="border-color: null; border-style: null; border-width: nullpx; border-radius: 5px; background-color: #00afb9; height: 100%; box-sizing: border-box;null">
+                    <div style="display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;height: 100%;">
+                        <img style="width: 50px;height: 50px;border-radius: 50%;"
+                             src="https://i.pravatar.cc/300?img=59"
+                             alt=""/>
+                        <div style="font-weight: bold; font-family: Arial; font-size: 14px">
+                            Chris
+                            Lysek
+                        </div>
+                    </div>
+                </div>
+            </foreignObject>
+        </g>
+        <g transform="translate(-400, 240)"
+           data-self="kb"
+           data-parent="mh"
+           style="font-size: null; font-weight: null; font-family: null; color: null;">
+            <foreignObject
+                    width="150"
+                    height="100">
+                <div xmlns="http://www.w3.org/1999/xhtml"
+                     style="border-color: null; border-style: null; border-width: nullpx; border-radius: 5px; background-color: #f8ad9d; height: 100%; box-sizing: border-box;null">
+                    <div style="display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;height: 100%;">
+                        <img style="width: 50px;height: 50px;border-radius: 50%;"
+                             src="https://i.pravatar.cc/300?img=65"
+                             alt=""/>
+                        <div style="font-weight: bold; font-family: Arial; font-size: 14px">
+                            Karyn
+                            Borbas
+                        </div>
+                    </div>
+                </div>
+            </foreignObject>
+        </g>
+        <g transform="translate(-200, 240)"
+           data-self="cr"
+           data-parent="mh"
+           style="font-size: null; font-weight: null; font-family: null; color: null;">
+            <foreignObject
+                    width="150"
+                    height="100">
+                <div xmlns="http://www.w3.org/1999/xhtml"
+                     style="border-color: null; border-style: null; border-width: nullpx; border-radius: 5px; background-color: #c9cba3; height: 100%; box-sizing: border-box;null">
+                    <div style="display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;height: 100%;">
+                        <img style="width: 50px;height: 50px;border-radius: 50%;"
+                             src="https://i.pravatar.cc/300?img=60"
+                             alt=""/>
+                        <div style="font-weight: bold; font-family: Arial; font-size: 14px">
+                            Chris
+                            Rup
+                        </div>
+                    </div>
+                </div>
+            </foreignObject>
+        </g>
+        <g transform="translate(0, 240)"
+           data-self="Noah_Chandler"
+           data-parent="cs"
+           style="font-size: null; font-weight: null; font-family: null; color: null;">
+            <foreignObject
+                    width="150"
+                    height="100">
+                <div xmlns="http://www.w3.org/1999/xhtml"
+                     style="border-color: null; border-style: null; border-width: nullpx; border-radius: 5px; background-color: #84a59d; height: 100%; box-sizing: border-box;null">
+                    <div style="display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;height: 100%;">
+                        <img style="width: 50px;height: 50px;border-radius: 50%;"
+                             src="https://i.pravatar.cc/300?img=57"
+                             alt=""/>
+                        <div style="font-weight: bold; font-family: Arial; font-size: 14px">
+                            Noah
+                            Chandler
+                        </div>
+                    </div>
+                </div>
+            </foreignObject>
+        </g>
+        <g transform="translate(200, 240)"
+           data-self="Felix_Wagner"
+           data-parent="cs"
+           style="font-size: null; font-weight: null; font-family: null; color: null;">
+            <foreignObject
+                    width="150"
+                    height="100">
+                <div xmlns="http://www.w3.org/1999/xhtml"
+                     style="border-color: null; border-style: null; border-width: nullpx; border-radius: 5px; background-color: #0081a7; height: 100%; box-sizing: border-box;null">
+                    <div style="display: flex;flex-direction: column;gap: 10px;justify-content: center;align-items: center;height: 100%;">
+                        <img style="width: 50px;height: 50px;border-radius: 50%;"
+                             src="https://i.pravatar.cc/300?img=52"
+                             alt=""/>
+                        <div style="font-weight: bold; font-family: Arial; font-size: 14px">
+                            Felix
+                            Wagner
+                        </div>
+                    </div>
+                </div>
+            </foreignObject>
+        </g>
+    </g>
+</svg>

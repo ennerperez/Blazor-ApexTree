@@ -5,6 +5,8 @@ VisualStudioVersion = 17.10.35707.196
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blazor-ApexTree", "Blazor-ApexTree\Blazor-ApexTree.csproj", "{48FFAE0B-1BEB-443C-BBBC-638DF4A25FC2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blazor-ApexTree-Demo", "Blazor-ApexTree-Demo\Blazor-ApexTree-Demo.csproj", "{B5640ADE-D0ED-40E2-BBC5-4814A80F3DE9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{48FFAE0B-1BEB-443C-BBBC-638DF4A25FC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{48FFAE0B-1BEB-443C-BBBC-638DF4A25FC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{48FFAE0B-1BEB-443C-BBBC-638DF4A25FC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5640ADE-D0ED-40E2-BBC5-4814A80F3DE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5640ADE-D0ED-40E2-BBC5-4814A80F3DE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5640ADE-D0ED-40E2-BBC5-4814A80F3DE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5640ADE-D0ED-40E2-BBC5-4814A80F3DE9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
