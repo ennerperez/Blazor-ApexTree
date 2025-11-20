@@ -125,6 +125,15 @@ public partial class ApexTree<TItem> : ComponentBase, IAsyncDisposable
 	{
         await JsRuntime.InvokeVoidAsync("blazorApextree.Render", Id, keepOldPosition);
     }
+    
+    /// <summary>
+    /// Export the chart.
+    /// </summary>
+    /// <param name="keepOldPosition">Undocumented.</param>
+    public ValueTask<string> ExportToSvg()
+    {
+        return JsRuntime.InvokeAsync<string>("blazorApextree.ExportToSvg", Id);
+    }
 
     /// <summary>
     /// Destroys the chart and recreates it. Useful when the dataset or options have changed.

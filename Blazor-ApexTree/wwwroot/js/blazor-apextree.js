@@ -121,6 +121,22 @@ window.blazorApextree = {
     },
 
     /**
+     * Export the chart to SVG.
+     * @param {string} id The HTML id of the element the chart is attached to.
+     */
+    ExportToSvg: function (id) {
+        if (this.ChartReferences.has(id) === false)
+            return;
+
+        var svg = document.querySelector(`#${id} div svg`).innerHTML
+            .replace(/(<img [\w\W]+?)(>)/g,"$1 />")
+            .replace(/(<br)(>)/g,"$1 />")
+            .replace(/(<hr)(>)/g,"$1 />")
+            .replace(/\n/g,"");
+        return svg;
+    },
+    
+    /**
      * Converts the provided JSON options into an object.
      * @param {any} options The options to deserialize.
      */
